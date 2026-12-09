@@ -88,7 +88,7 @@
   "dependencies": {
     "chokidar": "^3.3.1",
     "fuse.js": "^6.4.6",
-    "glob": "^7.1.6",
+    "glob": "^14.0.6",
     "lnk": "^1.1.0",
     "lodash": "^4.17.23",
     "node-cleanup": "^2.1.2",
